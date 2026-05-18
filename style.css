@@ -1,0 +1,188 @@
+/* 全局重置与基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", serif;
+}
+
+/* 非遗主题配色：古典红、墨黑、米白、竹青 */
+:root {
+  --main-red: #a82c2c;
+  --ink-black: #2c2c2c;
+  --paper-white: #f8f5f0;
+  --bamboo-green: #5a7247;
+  --light-gray: #e6e2d9;
+}
+
+body {
+  background-color: var(--paper-white);
+  color: var(--ink-black);
+  line-height: 1.6;
+}
+
+/* 导航栏样式 */
+.navbar {
+  background-color: var(--main-red);
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  padding: 0.5rem 0;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  border-bottom: 2px solid white;
+  color: var(--light-gray);
+}
+
+/* 页面容器 */
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* 标题样式 */
+.page-title {
+  text-align: center;
+  margin: 2rem 0;
+  color: var(--main-red);
+  font-size: 2rem;
+  position: relative;
+}
+
+.page-title::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background-color: var(--main-red);
+  display: block;
+  margin: 0.5rem auto;
+}
+
+/* 卡片样式（非遗风） */
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.2rem;
+}
+
+.card-title {
+  color: var(--main-red);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* 轮播图样式 */
+.swiper {
+  width: 100%;
+  height: 500px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  color: white;
+  padding: 2rem;
+}
+
+.swiper-text h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* 网格布局 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+/* 动态框样式 */
+.dynamic-box {
+  border: 2px solid var(--light-gray);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.dynamic-box:hover {
+  border-color: var(--main-red);
+  background-color: #fff9f5;
+}
+
+/* 页脚 */
+.footer {
+  background-color: var(--ink-black);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
